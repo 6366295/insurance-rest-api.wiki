@@ -1,5 +1,7 @@
 Design document for the software in this repository. The end result should be a piece of end-2-end software, where customers can apply for some generic insurance.
 
+# Change History
+
 # Participants
 
 List of participants of using this software
@@ -23,10 +25,10 @@ Customer:
 
 The software makes use of the REST architectural style, which inherently uses the Client/Server design pattern. Benefit of such a design is that it makes it easy to add more clients to the system.
 
-(Add Image Here)
+![](https://raw.githubusercontent.com/6366295/insurance-rest-api/master/images/ContextDiagram.png)
 
 # Technical View - Insurance REST API
 
 The API gets a request from a client, API responds.
 
-(Add Image Here)
+![](https://raw.githubusercontent.com/6366295/insurance-rest-api/master/images/TechnicalView.png)
